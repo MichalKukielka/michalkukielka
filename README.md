@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hey, I'm Michał Kukiełka 👋
 
-<!--
-**MichalKukielka/michalkukielka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run Middly. We build web and mobile apps for Polish startups. Mostly TypeScript. I complain about CSS more than I should.
 
-Here are some ideas to get you started:
+#### 🔨 Currently building
+- **STANcja** *(MVP)* — move-in / move-out condition reports for rental apartments. Photo-first, signed by both sides, kills deposit disputes before they start.
+- **[middly.dev](https://middly.dev)** — studio website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🧰 Stack
+**Frontend:** TypeScript · React · Next.js · React Native (Expo)  
+**Backend:** Node.js · Hono · Prisma · Postgres  
+**Tooling:** Turborepo · Vitest · Playwright · ESLint · Husky
+
+#### 📬 Find me
+- 🌐 [middly.dev](https://middly.dev)
+- 💼 [LinkedIn](https://linkedin.com/in/michalkukielka)
+- 📧 michal@middly.dev
